@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Always learning, always building">
+<title>Always learning, always building</title>
+<defs>
+  <linearGradient id="fg" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+  </linearGradient>
+  <clipPath id="fc"><rect width="1200" height="150" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#fc)">
+  <g opacity="0.35">
+    <path d="M0 58 Q150.0 42.0 300.0 58 Q450.0 74.0 600.0 58 Q750.0 42.0 900.0 58 Q1050.0 74.0 1200.0 58 Q1350.0 42.0 1500.0 58 Q1650.0 74.0 1800.0 58 Q1950.0 42.0 2100.0 58 Q2250.0 74.0 2400.0 58 V150 H0 Z" fill="url(#fg)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="16s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g opacity="0.6">
+    <path d="M0 76 Q150.0 56.0 300.0 76 Q450.0 96.0 600.0 76 Q750.0 56.0 900.0 76 Q1050.0 96.0 1200.0 76 Q1350.0 56.0 1500.0 76 Q1650.0 96.0 1800.0 76 Q1950.0 56.0 2100.0 76 Q2250.0 96.0 2400.0 76 V150 H0 Z" fill="url(#fg)">
+      <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="11s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <path d="M0 96 Q150.0 82.0 300.0 96 Q450.0 110.0 600.0 96 Q750.0 82.0 900.0 96 Q1050.0 110.0 1200.0 96 Q1350.0 82.0 1500.0 96 Q1650.0 110.0 1800.0 96 Q1950.0 82.0 2100.0 96 Q2250.0 110.0 2400.0 96 V150 H0 Z" fill="url(#fg)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <text x="600.0" y="132" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="20" font-weight="700" fill="#0D1117" letter-spacing="3">ALWAYS LEARNING  ·  ALWAYS BUILDING</text>
+</g>
+</svg>
