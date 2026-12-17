@@ -43,7 +43,7 @@ def fetch_days():
     base = gql(CAL, {"login": USER, "from": None, "to": None})["user"]["contributionsCollection"]
     weeks = [[(d["date"], d["contributionCount"]) for d in w["contributionDays"]]
              for w in base["contributionCalendar"]["weeks"]]
-    today = weeks[-1][-1][0]  # the default calendar ends on "today"
+    today = weeks[-1][-1][0]  # the default calendar ends on "today" (UTC)
     days = {}
     for year in sorted(base["contributionYears"]):
         start = f"{year}-01-01T00:00:00Z"
@@ -51,7 +51,9 @@ def fetch_days():
         cc = gql(CAL, {"login": USER, "from": start, "to": end})["user"]["contributionsCollection"]
         for w in cc["contributionCalendar"]["weeks"]:
             for d in w["contributionDays"]:
-                if d["date"] <= today:  # year calendars include future days
+                # year calendars pad with future days; keep those only if they already have
+                # contributions (commits made in a timezone ahead of UTC land on "tomorrow")
+                if d["date"] <= today or d["contributionCount"] > 0:
                     days[d["date"]] = d["contributionCount"]
     for w in weeks:
         for date, count in w:
